@@ -1,0 +1,119 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+  line-height: 1.6;
+}
+
+.navbar ul {
+  list-style-type: none;
+  background-color: #333;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: white;
+  display: block;
+  padding: 10px 20px;
+  text-align: center;
+}
+
+.navbar a:hover {
+  background-color: #161616;
+}
+
+.navbar li {
+  display: inline-block;
+}
+
+.navbar {
+  text-align: center;
+}
+
+header {
+  padding: 20px;
+  text-align: center;
+}
+header h1 {
+  font-size: 40px;
+  margin-top: 10px;
+}
+
+.profile-pic {
+  width: 200%;
+  border-radius: 10px;
+  border-radius: 10px;
+  border: 3px solid #444;
+  margin: 20px;
+}
+
+main {
+  width: 90%;
+  margin: 20px auto;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+.intro h2 {
+  margin-bottom: 10px;
+  color: #333;
+  margin: 10px;
+}
+.intro p {
+  margin-bottom: 15px;
+  color: #666;
+  margin: 10px;
+}
+
+.education-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid #ddd;
+}
+
+.education-table th,
+.education-table td {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+  border: 1px solid #ddd;
+}
+
+.education-table th {
+  background-color: #f2f2f2;
+}
+
+.footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #333;
+  color: white;
+  margin-top: 20px;
+}
+
+.skills,
+.projects,
+.education,
+.contact,
+.intro {
+  background: white;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
